@@ -1,5 +1,8 @@
 Welcome to the tec-LACE-LINK wiki!
 
+## note
+It is crucial to note that further research, experimentation, and refinement are necessary for each of these approaches to ensure their safety, effectiveness, and feasibility. Ethical considerations, regulatory compliance, and individual consent should always be prioritized when exploring such methods.
+
 ## transmitting signals detected by EEG back into the brain harmlessly
 While it is important to note that directly beaming signals into the brain in a harmless manner is a complex and challenging task, here are five potential approaches that could be explored for transmitting signals detected by EEG back into the brain harmlessly:
 
@@ -27,5 +30,3 @@ Optogenetics has been instrumental in studying a wide range of neurological and 
 
 However, it is important to note that optogenetics is primarily a research tool and is not yet used widely in clinical applications. Challenges associated with its practical implementation, including the need for genetic modification and precise light delivery, limit its immediate translation to human therapies. Nonetheless, optogenetics continues to advance our understanding of the brain and holds promise for future therapeutic interventions in neurological and psychiatric disorders.
 
-## note
-It is crucial to note that further research, experimentation, and refinement are necessary for each of these approaches to ensure their safety, effectiveness, and feasibility. Ethical considerations, regulatory compliance, and individual consent should always be prioritized when exploring such methods.
