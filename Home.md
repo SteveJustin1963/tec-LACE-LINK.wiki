@@ -30,6 +30,22 @@ TMS is a versatile tool with various applications in both research and clinical 
 
 It is important to note that while TMS is generally considered safe, it is not suitable for everyone. Individuals with certain medical conditions or implants, such as pacemakers or metal objects in the head, may not be eligible for TMS due to safety concerns. Therefore, proper assessment and supervision by trained professionals are crucial when considering TMS as a research tool or therapeutic intervention.
 
+## effects 
+Transcranial Magnetic Stimulation (TMS) has been shown to have therapeutic effects and can effectively modulate brain activity. It has demonstrated clinical efficacy in various conditions, including treatment-resistant depression, migraine, obsessive-compulsive disorder (OCD), and certain types of chronic pain. However, it is important to note that TMS may not work for everyone, and individual responses to treatment can vary.
+
+As for what it feels like during a TMS session, sensations experienced by individuals can differ. Here is a general description of what one might expect:
+
+1. Sensation at the Treatment Site: During TMS, you will typically feel a tapping or clicking sensation on the scalp beneath the treatment coil. This sensation is caused by the magnetic pulses and is often described as similar to a light, repetitive tapping on the head.
+
+2. Muscle Contractions: Depending on the specific parameters used during TMS, you may also experience mild muscle contractions in the face, scalp, or hand muscles. These contractions are a result of the stimulation and are generally well-tolerated. They are usually not painful but can feel slightly uncomfortable.
+
+3. Discomfort or Headache: Some individuals may experience mild discomfort or a headache during or after TMS sessions. This is usually temporary and can be managed with over-the-counter pain relievers, if necessary.
+
+It is important to communicate any discomfort or concerns to the TMS provider during the session, as they can make adjustments to optimize the treatment and minimize any discomfort.
+
+Overall, TMS is considered a safe and well-tolerated procedure. However, individual experiences can vary, and some individuals may find certain sensations more bothersome than others. It is recommended to discuss any specific concerns or questions with the healthcare provider or TMS specialist who will be administering the treatment. They can provide more detailed information and address any individual considerations or potential side effects based on your specific situation.
+
+
 5. Optogenetics: Employ optogenetics, a technique that combines genetic engineering and light stimulation, to activate specific neurons in response to the EEG-detected signals. By introducing light-sensitive proteins into targeted brain cells, these cells can be activated or inhibited using light pulses, enabling the transmission of information. 
 
 Optogenetics is a cutting-edge technique that combines genetic engineering and light stimulation to control the activity of specific neurons in the brain. It allows researchers to gain precise control over the activation or inhibition of targeted brain cells using light pulses. Optogenetics involves introducing light-sensitive proteins, called opsins, into specific neurons through genetic modification.
