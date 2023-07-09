@@ -14,6 +14,22 @@ While it is important to note that directly beaming signals into the brain in a 
 
 4. Transcranial Magnetic Stimulation (TMS): Utilize transcranial magnetic stimulation techniques to non-invasively stimulate specific brain regions based on the EEG-detected signals. TMS involves the use of magnetic fields to induce electrical currents in targeted areas of the brain, allowing for the transmission of information.
 
+Transcranial Magnetic Stimulation (TMS) is a non-invasive technique that uses magnetic fields to stimulate specific regions of the brain. It involves the application of brief, focused magnetic pulses to the scalp, which generate electrical currents in the underlying brain tissue. These currents can selectively activate or inhibit neurons in the targeted area, allowing researchers to modulate brain activity and study the effects on cognition, behavior, and various neurological and psychiatric conditions.
+
+The basic principle of TMS involves using a coil, typically called a "stimulating coil," which is placed on the scalp over the desired brain region. When an electric current is passed through the coil, it creates a rapidly changing magnetic field. This magnetic field induces an electric field in the underlying brain tissue, which can depolarize or hyperpolarize neurons depending on the stimulation parameters.
+
+TMS can be applied in different ways, depending on the research or clinical goals:
+
+- Single-Pulse TMS: In this mode, a single magnetic pulse is delivered to the targeted brain region, resulting in a transient, localized activation or inhibition of neurons. It is commonly used to map the functional organization of the brain and to investigate the connectivity between different brain areas.
+
+- Repetitive TMS (rTMS): In rTMS, a series of magnetic pulses is applied repeatedly over time. This allows for longer-lasting effects on brain activity. Depending on the stimulation parameters (such as frequency, intensity, and duration), rTMS can be used to either enhance or suppress neuronal activity in the stimulated region. It has been explored as a therapeutic intervention for various neurological and psychiatric disorders, including depression, chronic pain, and stroke rehabilitation.
+
+- Theta Burst Stimulation (TBS): TBS is a specific pattern of repetitive TMS that involves bursts of high-frequency magnetic pulses delivered at theta frequency (e.g., 5 Hz). This pattern of stimulation has been shown to induce longer-lasting effects on cortical excitability compared to traditional rTMS protocols.
+
+TMS is a versatile tool with various applications in both research and clinical settings. It enables researchers to investigate the causal relationships between brain activity and behavior, contributing to our understanding of brain function. In a clinical context, TMS has shown promise as a potential therapeutic option for various neurological and psychiatric disorders, although its use in clinical practice is currently limited to specific conditions and under medical supervision.
+
+It is important to note that while TMS is generally considered safe, it is not suitable for everyone. Individuals with certain medical conditions or implants, such as pacemakers or metal objects in the head, may not be eligible for TMS due to safety concerns. Therefore, proper assessment and supervision by trained professionals are crucial when considering TMS as a research tool or therapeutic intervention.
+
 5. Optogenetics: Employ optogenetics, a technique that combines genetic engineering and light stimulation, to activate specific neurons in response to the EEG-detected signals. By introducing light-sensitive proteins into targeted brain cells, these cells can be activated or inhibited using light pulses, enabling the transmission of information. 
 
 Optogenetics is a cutting-edge technique that combines genetic engineering and light stimulation to control the activity of specific neurons in the brain. It allows researchers to gain precise control over the activation or inhibition of targeted brain cells using light pulses. Optogenetics involves introducing light-sensitive proteins, called opsins, into specific neurons through genetic modification.
