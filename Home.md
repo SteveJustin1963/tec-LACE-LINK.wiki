@@ -52,6 +52,8 @@ Overall, TMS is considered a safe and well-tolerated procedure. However, individ
 
 
 ## Optogenetics: 
+https://en.wikipedia.org/wiki/Optogenetics
+
 Employ optogenetics, a technique that combines genetic engineering and light stimulation, to activate specific neurons in response to the EEG-detected signals. By introducing light-sensitive proteins into targeted brain cells, these cells can be activated or inhibited using light pulses, enabling the transmission of information. 
 
 Optogenetics is a cutting-edge technique that combines genetic engineering and light stimulation to control the activity of specific neurons in the brain. It allows researchers to gain precise control over the activation or inhibition of targeted brain cells using light pulses. Optogenetics involves introducing light-sensitive proteins, called opsins, into specific neurons through genetic modification.
