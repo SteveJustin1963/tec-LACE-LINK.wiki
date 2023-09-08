@@ -31,6 +31,9 @@ TMS can be applied in different ways, depending on the research or clinical goal
 
 - Theta Burst Stimulation (TBS): TBS is a specific pattern of repetitive TMS that involves bursts of high-frequency magnetic pulses delivered at theta frequency (e.g., 5 Hz). This pattern of stimulation has been shown to induce longer-lasting effects on cortical excitability compared to traditional rTMS protocols.
 
+![image](https://github.com/SteveJustin1963/tec-LACE-LINK/assets/58069246/d3d3c027-09ca-4283-9dd2-ee3db3da4e12)
+
+
 TMS is a versatile tool with various applications in both research and clinical settings. It enables researchers to investigate the causal relationships between brain activity and behavior, contributing to our understanding of brain function. In a clinical context, TMS has shown promise as a potential therapeutic option for various neurological and psychiatric disorders, although its use in clinical practice is currently limited to specific conditions and under medical supervision.
 
 It is important to note that while TMS is generally considered safe, it is not suitable for everyone. Individuals with certain medical conditions or implants, such as pacemakers or metal objects in the head, may not be eligible for TMS due to safety concerns. Therefore, proper assessment and supervision by trained professionals are crucial when considering TMS as a research tool or therapeutic intervention.
